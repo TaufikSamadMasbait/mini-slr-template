@@ -17,7 +17,7 @@ Etika Profesi dan HaKI – Rekayasa Sistem Komputer – Semester VII – Pertemu
 7. Tulis laporan pada `report/mini-slr.md`.
 8. Lengkapi `AI-ACKNOWLEDGEMENT.md`, lalu salin pernyataannya ke bagian 6 laporan.
 9. Ekspor laporan ke PDF (lihat `docs/panduan-ekspor-pdf.md`).
-10. Push versi akhir, centang daftar periksa di Pull Request yang sama, lalu kirim tautannya melalui kanal kelas.
+10. Push versi akhir, centang daftar periksa di Pull Request yang sama, lalu kirim tautan PR, hash commit, dan PDF ke email dosen (format email ada di `assignment/panduan-tugas.md`).
 
 Lakukan commit dan push di setiap tahap, bukan sekaligus di akhir.
 

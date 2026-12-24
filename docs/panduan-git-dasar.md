@@ -81,7 +81,7 @@ Hindari pesan seperti `update`, `revisi`, atau `fix` tanpa keterangan.
 1. Pastikan semua perubahan sudah di-push ke branch `laporan`.
 2. Buka PR yang dibuat saat presensi, lalu centang daftar periksanya.
 3. Ambil hash commit terakhir dengan `git rev-parse HEAD`.
-4. Kirim tautan PR, hash commit, dan PDF melalui kanal kelas.
+4. Kirim tautan PR, hash commit, dan PDF ke email dosen yang dibagikan di grup WhatsApp kelas. Format email ada di `assignment/panduan-tugas.md`.
 
 Jika ada masukan dosen, perbaiki di branch `laporan`, commit, lalu push. **Jangan klik Merge sebelum tugas dinilai.**
 

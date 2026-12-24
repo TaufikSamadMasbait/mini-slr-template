@@ -85,7 +85,7 @@ Mahasiswa wajib mengungkapkan penggunaan AI dan bertanggung jawab atas seluruh i
 3. Kerjakan tugas pada branch yang sama dengan commit bermakna di setiap tahap.
 4. Simpan log pencarian, matriks, referensi, laporan Markdown dan PDF, serta AI acknowledgement.
 5. Setelah selesai, centang daftar periksa di Pull Request tersebut.
-6. Kirim tautan Pull Request, hash commit terakhir, dan PDF melalui kanal kelas sebelum batas waktu.
+6. Kirim tautan Pull Request, hash commit terakhir, dan PDF melalui email sebelum batas waktu (format di bawah).
 
 Versi yang dinilai adalah commit dengan hash yang dikirimkan. Jangan melakukan merge sebelum tugas dinilai. Riwayat commit adalah dokumentasi proses, bukan satu-satunya bukti kepengarangan.
 
@@ -94,4 +94,9 @@ Panduan langkah demi langkah: `docs/panduan-git-dasar.md`.
 **Presensi:** dihitung dari waktu Pull Request dibuka dan jawaban `PRESENSI.md` yang terisi lengkap.  
 **Batas presensi:** Minggu, 27 Desember 2026, pukul 23.59 WIB  
 **Batas pengumpulan:** Kamis, 7 Januari 2027, pukul 23.59 WIB  
-**Kanal pengumpulan:** [isi LMS/kanal kelas]
+**Kanal pengumpulan:** email dosen yang telah dibagikan di grup WhatsApp kelas
+
+Format email:
+- **Subjek:** `[MiniSLR-P13] NIM - Nama`
+- **Isi:** tautan Pull Request dan hash commit terakhir
+- **Lampiran:** `NIM_Nama_MiniSLR_Pertemuan13.pdf`
