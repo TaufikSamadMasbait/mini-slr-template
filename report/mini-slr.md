@@ -15,6 +15,8 @@
 
 ### Pertanyaan kajian
 
+<!-- Pilih 2 RQ, lalu hapus dua lainnya. Nomor RQ jangan diubah. -->
+
 - **RQ1:** Bagaimana Artificial Intelligence dimanfaatkan untuk mendeteksi bug dan kerentanan keamanan perangkat lunak?
 - **RQ2:** Apa saja jenis ancaman dan kerentanan keamanan yang dihadapi oleh ekosistem perangkat lunak open source?
 - **RQ3:** Bagaimana AI dapat dimanfaatkan untuk meningkatkan keamanan perangkat lunak dan software supply chain?
@@ -40,27 +42,31 @@
 
 ### 3.2 Karakteristik literatur
 
-<!-- Sebaran tahun, jenis publikasi, metode, dan RQ yang dijawab. -->
+<!-- Sebaran tahun, jenis publikasi, metode, dan RQ yang dijawab (hanya 2 RQ pilihan). -->
 
 ## 4. Analisis dan Pembahasan
 
 <!-- Bandingkan dan hubungkan antarartikel, jangan meringkas satu per satu. Tunjukkan persamaan, perbedaan, keterbatasan bukti, dan interpretasi Anda. -->
 
-### 4.1 Pemanfaatan AI untuk menemukan dan mendeteksi kerentanan (RQ1)
+<!-- Buat satu subbab untuk tiap RQ yang dipilih. Panduan isi:
+RQ1: pemanfaatan AI untuk menemukan dan mendeteksi kerentanan.
+RQ2: jenis ancaman terhadap perangkat lunak open source.
+RQ3: peran AI dalam pengamanan perangkat lunak dan software supply chain.
+RQ4: risiko penyalahgunaan AI, etika, dan tanggung jawab profesional. -->
 
-### 4.2 Ancaman terhadap perangkat lunak open source (RQ2)
+### 4.1 [Pembahasan RQ pilihan pertama]
 
-### 4.3 Peran AI dalam pengamanan perangkat lunak dan software supply chain (RQ3)
+### 4.2 [Pembahasan RQ pilihan kedua]
 
-### 4.4 Risiko penyalahgunaan AI (RQ4)
+### 4.3 Implikasi etika profesi
 
-### 4.5 Implikasi etika profesi dan tanggung jawab pengembang (RQ4)
+<!-- Cukup 1-2 paragraf. Jika memilih RQ4, bagian ini boleh digabung ke pembahasan RQ4. -->
 
-### 4.6 Peluang dan tantangan penelitian lanjutan
+### 4.4 Peluang dan tantangan penelitian lanjutan
 
 ## 5. Kesimpulan
 
-<!-- Jawab RQ1-RQ4 berdasarkan bukti, lalu beri rekomendasi yang proporsional. -->
+<!-- Jawab 2 RQ yang dipilih berdasarkan bukti, lalu beri rekomendasi yang proporsional. -->
 
 ## 6. AI Acknowledgement
 

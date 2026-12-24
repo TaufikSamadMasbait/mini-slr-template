@@ -8,7 +8,7 @@ Isi setelah membaca `README.md` dan `assignment/panduan-tugas.md`. Gunakan kalim
 - Username GitHub:
 
 ## Bukti baca
-1. RQ yang paling menarik bagi saya dan alasannya (2–3 kalimat):
+1. Dua RQ yang saya pilih dan alasannya (2–3 kalimat):
 2. Dua kata kunci atau query yang akan saya coba pertama kali:
 3. Satu larangan penggunaan AI dalam tugas ini dan mengapa penting:
 4. Satu hal yang belum saya pahami dari tugas ini:

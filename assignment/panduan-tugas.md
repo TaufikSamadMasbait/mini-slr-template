@@ -7,12 +7,14 @@ Susun tinjauan literatur sistematis skala mini mengenai pemanfaatan AI untuk men
 Mahasiswa diharapkan mampu menyusun strategi pencarian, menyeleksi sumber ilmiah, membandingkan metode dan temuan, menyintesis literatur, serta menjelaskan implikasi etika profesi.
 
 ### 2. Pertanyaan penelitian
+**Pilih 2 dari 4 RQ berikut.** Laporan cukup membahas dan menjawab dua RQ yang dipilih.
+
 - **RQ1:** Bagaimana Artificial Intelligence dimanfaatkan untuk mendeteksi bug dan kerentanan keamanan perangkat lunak?
 - **RQ2:** Apa saja jenis ancaman dan kerentanan keamanan yang dihadapi oleh ekosistem perangkat lunak open source?
 - **RQ3:** Bagaimana AI dapat dimanfaatkan untuk meningkatkan keamanan perangkat lunak dan software supply chain?
 - **RQ4:** Apa tantangan etika dan tanggung jawab profesional dalam penggunaan AI untuk menemukan dan menangani kerentanan keamanan?
 
-RQ boleh dikembangkan menjadi subpertanyaan yang lebih spesifik sesuai literatur yang ditemukan.
+Tuliskan pilihan RQ di `PRESENSI.md`. Pilihan masih boleh diganti setelah pencarian literatur awal, asalkan `search/search-strategy.md` dan laporan ikut disesuaikan. RQ boleh dikembangkan menjadi subpertanyaan yang lebih spesifik sesuai literatur yang ditemukan.
 
 ### 3. Sumber dan kata kunci
 Gunakan IEEE Xplore, ACM Digital Library, ScienceDirect, SpringerLink, atau Google Scholar.
@@ -29,14 +31,14 @@ Contoh kata kunci:
 Catat tanggal pencarian, database, query, filter, dan jumlah hasil dalam `search/search-log.md`.
 
 ### 4. Kriteria seleksi
-**Inklusi:** artikel jurnal/prosiding ilmiah; relevan dengan minimal satu RQ; metode atau temuan dapat dianalisis; utamakan tahun 2021–2026.
+**Inklusi:** artikel jurnal/prosiding ilmiah; relevan dengan minimal satu RQ yang dipilih; metode atau temuan dapat dianalisis; utamakan tahun 2021–2026.
 
 **Eksklusi:** artikel duplikat; tulisan populer tanpa dasar ilmiah memadai; artikel yang hanya menyebut AI/open source sepintas; sumber yang metadata atau isinya tidak dapat diverifikasi.
 
 Target minimal **5 artikel ilmiah**. Laporan keamanan, dokumentasi teknis, dan situs resmi boleh menjadi pendukung, tetapi tidak dihitung dalam lima artikel tersebut.
 
 ### 5. Tahapan Mini-SLR
-1. Pahami fokus dan RQ.
+1. Pahami fokus, lalu pilih 2 RQ.
 2. Susun kata kunci dan query.
 3. Lakukan pencarian serta catat hasil.
 4. Hapus duplikasi dan seleksi judul/abstrak.
@@ -49,11 +51,11 @@ Target minimal **5 artikel ilmiah**. Laporan keamanan, dokumentasi teknis, dan s
 
 ### 6. Struktur laporan (5–7 halaman)
 Tidak termasuk sampul dan daftar pustaka.
-1. **Pendahuluan:** latar belakang, masalah, tujuan, dan RQ.
+1. **Pendahuluan:** latar belakang, masalah, tujuan, dan 2 RQ yang dipilih.
 2. **Metode Mini-SLR:** database, query, tanggal pencarian, kriteria seleksi, proses pencarian.
 3. **Hasil:** tabel ringkasan literatur (No., Penulis/Tahun, Fokus Penelitian, Metode, Temuan Utama), karakteristik artikel dan temuan tematik.
-4. **Analisis dan Pembahasan:** sintesis lintas artikel per RQ, perbedaan temuan, keterbatasan bukti, risiko penyalahgunaan AI, implikasi keamanan dan etika.
-5. **Kesimpulan:** jawaban atas RQ dan rekomendasi.
+4. **Analisis dan Pembahasan:** sintesis lintas artikel untuk 2 RQ yang dipilih, perbedaan temuan, keterbatasan bukti, serta implikasi etika profesi secara singkat.
+5. **Kesimpulan:** jawaban atas 2 RQ yang dipilih dan rekomendasi.
 6. **AI Acknowledgement:** ditulis di dalam laporan, bukan hanya di file terpisah.
 7. **Daftar pustaka.**
 

@@ -72,7 +72,7 @@ Ulangi untuk setiap kelompok perubahan yang bermakna. PR akan diperbarui otomati
 - `Mencatat hasil pencarian IEEE Xplore`
 - `Menambahkan hasil seleksi artikel`
 - `Memperbarui matriks ekstraksi`
-- `Menyusun analisis dan pembahasan RQ1-RQ2`
+- `Menyusun analisis dan pembahasan RQ pertama`
 - `Menambahkan laporan PDF dan pernyataan AI`
 
 Hindari pesan seperti `update`, `revisi`, atau `fix` tanpa keterangan.

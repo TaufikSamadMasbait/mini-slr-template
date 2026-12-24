@@ -31,6 +31,7 @@ Lakukan commit dan push di setiap tahap, bukan sekaligus di akhir.
 - `.github/` – daftar periksa yang muncul saat membuka Pull Request.
 
 ### Ketentuan penting
+- Pilih **2 dari 4 RQ** yang tersedia di panduan tugas.
 - Tugas individu; minimal 5 artikel jurnal/prosiding ilmiah; utamakan publikasi 2021–2026.
 - Verifikasi seluruh referensi, DOI, kutipan, dan temuan pada artikel asli.
 - **Jangan unggah PDF artikel orang lain.** Cantumkan DOI atau URL saja, karena artikel dilindungi hak cipta.

@@ -1,6 +1,8 @@
 # Strategi Pencarian Literatur
 
 ## Fokus dan pertanyaan penelitian
+Pilih 2 RQ, lalu hapus dua lainnya.
+
 - RQ1: Bagaimana Artificial Intelligence dimanfaatkan untuk mendeteksi bug dan kerentanan keamanan perangkat lunak?
 - RQ2: Apa saja jenis ancaman dan kerentanan keamanan yang dihadapi oleh ekosistem perangkat lunak open source?
 - RQ3: Bagaimana AI dapat dimanfaatkan untuk meningkatkan keamanan perangkat lunak dan software supply chain?
