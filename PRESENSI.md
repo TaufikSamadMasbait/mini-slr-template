@@ -2,9 +2,9 @@
 
 Isi setelah membaca `README.md` dan `assignment/panduan-tugas.md`. Gunakan kalimat sendiri, dan isi data di repository masing-masing.
 
-- Nama:
-- NIM:
-- Kelas:
+- Nama:Taufik Samad Masbait
+- NIM: 251073005
+- Kelas: 
 - Username GitHub:
 
 ## Bukti baca
