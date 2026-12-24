@@ -90,6 +90,6 @@ Versi yang dinilai adalah commit dengan hash yang dikirimkan. Jangan melakukan m
 Panduan langkah demi langkah: `docs/panduan-git-dasar.md`.
 
 **Presensi:** dihitung dari waktu Pull Request dibuka dan jawaban `PRESENSI.md` yang terisi lengkap.  
-**Batas presensi:** [isi tanggal dan waktu]  
+**Batas presensi:** Minggu, 27 Desember 2026, pukul 23.59 WIB  
 **Batas pengumpulan:** [isi tanggal dan waktu]  
 **Kanal pengumpulan:** [isi LMS/kanal kelas]
