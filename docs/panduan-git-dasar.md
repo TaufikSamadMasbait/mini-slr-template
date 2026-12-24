@@ -21,14 +21,26 @@ git config --global user.email "email@contoh.com"
 GitHub tidak menerima kata sandi akun saat `git push`. Di Windows, Git akan membuka browser untuk masuk. Di macOS/Linux, pasang GitHub CLI lalu jalankan `gh auth login`.
 
 ## 2. Membuat repository dari template
-1. Buka repository template dosen.
+Terima dulu undangan organization `rsk-etika-profesi` melalui email atau https://github.com/orgs/rsk-etika-profesi/invitation.
+
+1. Buka https://github.com/rsk-etika-profesi/mini-slr-template.
 2. Klik **Use this template** → **Create a new repository**.
-3. Pada **Owner**, pilih organization kelas. Jika kelas tidak memakai organization, pilih akun sendiri.
+3. Pada **Owner**, ganti akun pribadi menjadi **`rsk-etika-profesi`**. GitHub otomatis memilih akun pribadi, jadi jangan sampai terlewat.
 4. Beri nama `mini-slr-NIM-nama` (huruf kecil, tanpa spasi).
 5. Pilih visibilitas **Private**.
 6. Klik **Create repository**.
 
-Jika repository dibuat di akun sendiri, undang dosen melalui **Settings → Collaborators → Add people**.
+Setelah selesai, pastikan alamatnya diawali `github.com/rsk-etika-profesi/`.
+
+### Jika Owner telanjur salah
+- **Belum mengerjakan apa pun:** buat ulang repository dengan Owner yang benar.
+- **Sudah mengerjakan:** buka **Settings → General → Danger Zone → Transfer ownership**, lalu pindahkan ke `rsk-etika-profesi`. Setelah itu, perbarui alamat di komputer:
+
+```bash
+git remote set-url origin URL-REPOSITORY-BARU
+```
+
+Jika `rsk-etika-profesi` tidak muncul di pilihan Owner, pastikan undangan sudah diterima. Jika tetap tidak muncul, hubungi dosen.
 
 ## 3. Clone dan membuat branch
 ```bash
@@ -92,6 +104,7 @@ Jika ada masukan dosen, perbaiki di branch `laporan`, commit, lalu push. **Janga
 | `Authentication failed` | Masuk ulang melalui browser atau `gh auth login` |
 | `rejected ... fetch first` | Jalankan `git pull --rebase origin laporan`, lalu `git push` |
 | Salah menambahkan file, belum commit | `git restore --staged NAMA-FILE` |
+| Dosen tidak dapat melihat repository | Periksa Owner, lihat "Jika Owner telanjur salah" pada langkah 2 |
 | Tidak ada perubahan saat membuat PR | Pastikan sudah commit dan push di branch `laporan` |
 
 Mahasiswa yang belum terbiasa dengan terminal dapat mengedit file melalui browser GitHub (tetap pilih branch `laporan`). Namun, untuk latihan Git, cobalah clone, add, commit, dan push.

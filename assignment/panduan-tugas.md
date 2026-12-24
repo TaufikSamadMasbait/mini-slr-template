@@ -80,7 +80,7 @@ AI **tidak boleh** digunakan untuk:
 Mahasiswa wajib mengungkapkan penggunaan AI dan bertanggung jawab atas seluruh isi.
 
 ### 9. Pengumpulan melalui GitHub
-1. Buat repository **privat** dari template dengan nama `mini-slr-NIM-nama`, pada organization kelas jika tersedia.
+1. Buat repository **privat** dari template dengan **Owner `rsk-etika-profesi`** dan nama `mini-slr-NIM-nama`.
 2. **Presensi:** pada branch `laporan`, isi `PRESENSI.md`, commit, push, lalu buka Pull Request ke `main` berjudul `Mini-SLR - NIM - Nama`.
 3. Kerjakan tugas pada branch yang sama dengan commit bermakna di setiap tahap.
 4. Simpan log pencarian, matriks, referensi, laporan Markdown dan PDF, serta AI acknowledgement.

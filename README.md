@@ -9,7 +9,10 @@ Etika Profesi dan HaKI – Rekayasa Sistem Komputer – Semester VII – Pertemu
 
 ### Langkah pengerjaan
 1. Baca `assignment/panduan-tugas.md` dan `assignment/rubrik-penilaian.md`.
-2. Buat repository **privat** dari template, clone, lalu buat branch `laporan` (lihat `docs/panduan-git-dasar.md`).
+2. Buat repository dari template dengan **Owner `rsk-etika-profesi`** dan visibilitas **Private**, clone, lalu buat branch `laporan` (lihat `docs/panduan-git-dasar.md`).
+
+   > **Perhatian:** GitHub otomatis memilih akun pribadi sebagai Owner. Ganti dulu menjadi `rsk-etika-profesi`. Jika tidak, dosen tidak dapat melihat repository dan presensi tidak terekap.
+
 3. **Presensi:** isi `PRESENSI.md`, commit, push, lalu buka Pull Request dari `laporan` ke `main`. Kehadiran tercatat saat Pull Request dibuka.
 4. Isi identitas di atas, lalu lengkapi `search/search-strategy.md`.
 5. Catat pencarian dan seleksi pada `search/search-log.md`.
