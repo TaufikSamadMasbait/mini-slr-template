@@ -9,9 +9,4 @@
 | Penulisan, sitasi, integritas | 15% | Struktur, bahasa, konsistensi sitasi, keaslian, pengungkapan AI |
 | **Total** | **100%** | |
 
-**Sangat baik:** sintesis kuat, metode transparan, referensi terverifikasi.  
-**Baik:** relevan dan cukup kritis, dengan kekurangan kecil.  
-**Cukup:** cenderung merangkum artikel, sintesis terbatas.  
-**Perlu perbaikan:** sumber tidak memadai, proses tidak jelas, analisis lemah, atau sitasi tidak terverifikasi.
-
 Jumlah commit tidak otomatis menunjukkan kualitas atau keaslian. Dosen dapat meminta mahasiswa menjelaskan isi laporan secara lisan.
