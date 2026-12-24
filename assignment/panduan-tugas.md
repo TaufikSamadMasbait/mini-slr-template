@@ -64,7 +64,7 @@ Tidak termasuk sampul dan daftar pustaka.
 - Margin kiri/atas 3 cm; kanan/bawah 2,5 cm.
 - Laporan akhir PDF dengan nama `NIM_Nama_MiniSLR_Pertemuan13.pdf`, disimpan di `report/`.
 - Cara ekspor: `docs/panduan-ekspor-pdf.md`.
-- Gunakan gaya sitasi konsisten, disarankan APA Style edisi ke-7.
+- Gunakan gaya sitasi **IEEE** secara konsisten: nomor dalam kurung siku di teks, misalnya [1], dan daftar pustaka diurutkan sesuai kemunculan pertama di teks.
 - Kutipan dan parafrasa harus merujuk pada sumber asli.
 
 ### 8. Penggunaan AI

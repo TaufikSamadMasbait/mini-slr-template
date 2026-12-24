@@ -30,7 +30,7 @@
 
 ### 3.1 Tabel ringkasan literatur
 
-<!-- Tabel ini wajib. Ambil isinya dari literature/literature-matrix.csv. -->
+<!-- Tabel ini wajib. Ambil isinya dari literature/literature-matrix.csv. Sertakan nomor sitasi pada kolom Penulis/Tahun, misalnya: Penulis dkk. (2024) [1]. -->
 
 | No. | Penulis/Tahun | Fokus Penelitian | Metode | Temuan Utama |
 |-------|---------------|------------------|--------------|----------------------|
@@ -74,4 +74,9 @@ RQ4: risiko penyalahgunaan AI, etika, dan tanggung jawab profesional. -->
 
 ## 7. Daftar Pustaka
 
-<!-- Gunakan APA Style edisi ke-7 secara konsisten, urut abjad, dan sertakan DOI/URL. -->
+<!-- Gunakan gaya IEEE secara konsisten. Urutkan sesuai kemunculan pertama di teks, bukan abjad, dan sertakan DOI/URL.
+Pola artikel jurnal:
+[1] A. Penulis dan B. Penulis, "Judul artikel," Nama Jurnal, vol. x, no. x, hlm. xx-xx, bulan tahun, doi: 10.xxxx/xxxxx.
+Pola prosiding:
+[2] A. Penulis, "Judul makalah," dalam Prosiding Nama Konferensi, tahun, hlm. xx-xx, doi: 10.xxxx/xxxxx.
+Nama jurnal dan prosiding ditulis miring. -->
