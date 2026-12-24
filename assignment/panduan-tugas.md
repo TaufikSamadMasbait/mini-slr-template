@@ -65,7 +65,6 @@ Tidak termasuk sampul dan daftar pustaka.
 - Laporan akhir PDF dengan nama `NIM_Nama_MiniSLR_Pertemuan13.pdf`, disimpan di `report/`.
 - Cara ekspor: `docs/panduan-ekspor-pdf.md`.
 - Gunakan gaya sitasi **IEEE** secara konsisten: nomor dalam kurung siku di teks, misalnya [1], dan daftar pustaka diurutkan sesuai kemunculan pertama di teks.
-- Kutipan dan parafrasa harus merujuk pada sumber asli.
 
 ### 8. Penggunaan AI
 AI boleh membantu mengembangkan kata kunci, memahami konsep, mengorganisasi tabel ekstraksi, dan memeriksa bahasa.
