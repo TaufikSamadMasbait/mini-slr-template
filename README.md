@@ -1,5 +1,5 @@
 # Mini-SLR: AI dan Keamanan Ekosistem Open Source
-Etika Profesi dan HaKI – Rekayasa Sistem Komputer – Semester VII – Pertemuan ke-13
+Etika Profesi dan HaKI – Rekayasa Sistem Komputer 
 
 ### Identitas mahasiswa
 - Nama:
