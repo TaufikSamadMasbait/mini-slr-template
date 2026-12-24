@@ -1,6 +1,6 @@
 # Presensi Pertemuan ke-13
 
-Isi setelah membaca `README.md` dan `assignment/panduan-tugas.md`. Gunakan kalimat sendiri.
+Isi setelah membaca `README.md` dan `assignment/panduan-tugas.md`. Gunakan kalimat sendiri, isi data dalam repo maisng-masing.
 
 - Nama:
 - NIM:
