@@ -9,4 +9,4 @@
 | Penulisan, sitasi, integritas | 15% | Struktur, bahasa, konsistensi sitasi, keaslian, pengungkapan AI |
 | **Total** | **100%** | |
 
-Jumlah commit tidak otomatis menunjukkan kualitas atau keaslian. Dosen dapat meminta mahasiswa menjelaskan isi laporan secara lisan.
+Jumlah commit tidak otomatis menunjukkan kualitas atau keaslian. 
