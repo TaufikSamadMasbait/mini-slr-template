@@ -39,3 +39,8 @@ Lakukan commit dan push di setiap tahap, bukan sekaligus di akhir.
 - Verifikasi seluruh referensi, DOI, kutipan, dan temuan pada artikel asli.
 - **Jangan unggah PDF artikel orang lain.** Cantumkan DOI atau URL saja, karena artikel dilindungi hak cipta.
 - Jangan unggah kata sandi, token, atau informasi rahasia.
+
+### AI Acknowledgement template
+Template ini disusun oleh dosen pengampu dengan bantuan Claude (Anthropic) untuk merapikan struktur repository, menyusun panduan Git dan ekspor PDF, serta membuat format laporan. Ketentuan tugas, pertanyaan kajian, penilaian, dan batas waktu ditetapkan oleh dosen, yang bertanggung jawab atas isi template.
+
+Pernyataan ini hanya berlaku untuk template. Mahasiswa tetap wajib mengisi pernyataannya sendiri di `AI-ACKNOWLEDGEMENT.md` dan di dalam laporan.
