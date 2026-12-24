@@ -87,7 +87,7 @@ Mahasiswa wajib mengungkapkan penggunaan AI dan bertanggung jawab atas seluruh i
 5. Setelah selesai, centang daftar periksa di Pull Request tersebut.
 6. Kirim tautan Pull Request, hash commit terakhir, dan PDF melalui email sebelum batas waktu (format di bawah).
 
-Versi yang dinilai adalah commit dengan hash yang dikirimkan. Jangan melakukan merge sebelum tugas dinilai. Riwayat commit adalah dokumentasi proses, bukan satu-satunya bukti kepengarangan.
+Versi yang dinilai adalah commit dengan hash yang dikirimkan. Jangan melakukan merge sebelum tugas dinilai. Riwayat commit adalah dokumentasi proses, bukan satu-satunya bukti.
 
 Panduan langkah demi langkah: `docs/panduan-git-dasar.md`.
 
