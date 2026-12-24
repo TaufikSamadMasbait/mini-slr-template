@@ -91,5 +91,5 @@ Panduan langkah demi langkah: `docs/panduan-git-dasar.md`.
 
 **Presensi:** dihitung dari waktu Pull Request dibuka dan jawaban `PRESENSI.md` yang terisi lengkap.  
 **Batas presensi:** Minggu, 27 Desember 2026, pukul 23.59 WIB  
-**Batas pengumpulan:** [isi tanggal dan waktu]  
+**Batas pengumpulan:** Kamis, 7 Januari 2027, pukul 23.59 WIB  
 **Kanal pengumpulan:** [isi LMS/kanal kelas]
