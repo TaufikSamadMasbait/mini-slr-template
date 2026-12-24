@@ -69,6 +69,26 @@ Kemudian di GitHub:
 
 Waktu yang dihitung sebagai presensi adalah waktu Pull Request dibuka di GitHub, bukan tanggal commit. **Jangan klik Merge atau Close**, karena PR ini dipakai sampai tugas dikumpulkan.
 
+### Alternatif: presensi lewat browser
+Gunakan cara ini jika Git di komputer belum siap.
+
+1. Buka repository milikmu di GitHub, lalu klik `PRESENSI.md`.
+2. Klik ikon pensil di kanan atas isi file, lalu isi presensinya.
+3. Klik **Commit changes...**. Sebuah jendela kecil akan muncul.
+4. Isi pesan commit, misalnya `Mengisi presensi pertemuan 13`.
+5. Pilih **Create a new branch for this commit and start a pull request**.
+6. Pada kolom nama branch, ganti isinya menjadi `laporan`. Kolom ini **bukan** untuk judul Pull Request.
+7. Klik **Propose changes**.
+8. Pada halaman berikutnya, ganti judul `Update PRESENSI.md` menjadi `Mini-SLR - NIM - Nama`.
+9. Klik **Create pull request**.
+
+Untuk melanjutkan di komputer setelah itu, clone repository lalu jalankan `git switch laporan` (tanpa `-c`, karena branch-nya sudah ada).
+
+**Jika ada yang keliru:**
+- **Telanjur commit ke `main`:** ubah `PRESENSI.md` sekali lagi, lalu ulangi mulai langkah 3.
+- **Nama branch bukan `laporan`:** presensi tetap sah. Lanjutkan memakai branch itu, dan ganti kata `laporan` pada perintah Git dengan nama branch tersebut.
+- **Judul PR belum diganti:** buka PR, klik ikon pensil atau **Edit** di sebelah judul, lalu perbaiki.
+
 ## 5. Menyimpan perubahan berikutnya
 ```bash
 git status
