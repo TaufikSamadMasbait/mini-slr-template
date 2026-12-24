@@ -1,0 +1,71 @@
+# AI dan Keamanan Ekosistem Open Source: Peluang, Ancaman, dan Tanggung Jawab Profesional
+
+**Mini Systematic Literature Review**
+
+**Nama:** [Nama]  
+**NIM:** [NIM]  
+**Mata kuliah:** Etika Profesi dan HaKI  
+**Program Studi:** Rekayasa Sistem Komputer
+
+<!-- Petunjuk di dalam tanda komentar seperti ini tidak ikut tercetak saat diekspor. -->
+
+## 1. Pendahuluan
+
+<!-- Latar belakang masalah, pentingnya AI dalam keamanan siber, hubungan AI dengan keamanan open source, dan tujuan kajian. -->
+
+### Pertanyaan kajian
+
+- **RQ1:** Bagaimana Artificial Intelligence dimanfaatkan untuk mendeteksi bug dan kerentanan keamanan perangkat lunak?
+- **RQ2:** Apa saja jenis ancaman dan kerentanan keamanan yang dihadapi oleh ekosistem perangkat lunak open source?
+- **RQ3:** Bagaimana AI dapat dimanfaatkan untuk meningkatkan keamanan perangkat lunak dan software supply chain?
+- **RQ4:** Apa tantangan etika dan tanggung jawab profesional dalam penggunaan AI untuk menemukan dan menangani kerentanan keamanan?
+
+## 2. Metode Kajian Literatur
+
+<!-- Database, tanggal pencarian, query, rentang tahun, kriteria inklusi/eksklusi, tahapan seleksi, dan jumlah artikel yang digunakan. Angkanya harus sama dengan search/search-log.md. -->
+
+## 3. Hasil Kajian Literatur
+
+### 3.1 Tabel ringkasan literatur
+
+<!-- Tabel ini wajib. Ambil isinya dari literature/literature-matrix.csv. -->
+
+| No. | Penulis/Tahun | Fokus Penelitian | Metode | Temuan Utama |
+|-------|---------------|------------------|--------------|----------------------|
+| 1 | | | | |
+| 2 | | | | |
+| 3 | | | | |
+| 4 | | | | |
+| 5 | | | | |
+
+### 3.2 Karakteristik literatur
+
+<!-- Sebaran tahun, jenis publikasi, metode, dan RQ yang dijawab. -->
+
+## 4. Analisis dan Pembahasan
+
+<!-- Bandingkan dan hubungkan antarartikel, jangan meringkas satu per satu. Tunjukkan persamaan, perbedaan, keterbatasan bukti, dan interpretasi Anda. -->
+
+### 4.1 Pemanfaatan AI untuk menemukan dan mendeteksi kerentanan (RQ1)
+
+### 4.2 Ancaman terhadap perangkat lunak open source (RQ2)
+
+### 4.3 Peran AI dalam pengamanan perangkat lunak dan software supply chain (RQ3)
+
+### 4.4 Risiko penyalahgunaan AI (RQ4)
+
+### 4.5 Implikasi etika profesi dan tanggung jawab pengembang (RQ4)
+
+### 4.6 Peluang dan tantangan penelitian lanjutan
+
+## 5. Kesimpulan
+
+<!-- Jawab RQ1-RQ4 berdasarkan bukti, lalu beri rekomendasi yang proporsional. -->
+
+## 6. AI Acknowledgement
+
+<!-- Salin pernyataan yang sudah dilengkapi dari AI-ACKNOWLEDGEMENT.md. -->
+
+## 7. Daftar Pustaka
+
+<!-- Gunakan APA Style edisi ke-7 secara konsisten, urut abjad, dan sertakan DOI/URL. -->
